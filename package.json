@@ -1,0 +1,10 @@
+{
+  "name": "alim-bayram-architecture-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Architecture and constructive-thinking portfolio for Alim Bayram.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node --check page_functions/site.js && node scripts/validate-site.mjs"
+  }
+}
